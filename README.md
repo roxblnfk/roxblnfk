@@ -1,36 +1,34 @@
-### Currently maintaining
+### Currently working on
 
-- **[Testo](https://github.com/php-testo)**  
-  The PHP Testing Framework You Control
-- **[Skills](https://github.com/roxblnfk/skills)**  
-  Composer plugin that discovers AI Skills bundled in your packages and installs them into your project — for LLM agents.
-- **[Cycle ORM](https://github.com/cycle/orm)**  
- ✔️ Made Cycle ORM v2.
-  Read summary drafts:
-  [`Ru`](https://gist.github.com/roxblnfk/e86fa6c591921b19dd8b9afaa1afd7cf)
-  [`En`](https://gist.github.com/roxblnfk/c6dbd42ac2a45d60eca43a2e13388ffa).  
- ✔️ Like ActiveRecord? Look at [cycle/active-record](https://github.com/cycle/active-record)
-- **[Spiral](https://github.com/spiral)**  
-  The best PHP framework for building distributed and reliable systems. There are Telemetry, IoC Scopes, full integration with [RoadRunner](https://github.com/roadrunner-server/roadrunner),
-  interceptors, gRPC and more. [Blog](https://spiral.dev/blog).
+- **Testo** · [github](https://github.com/php-testo) · [docs](https://php-testo.github.io/) · [blog](https://php-testo.github.io/blog/)  
+  The PHP testing framework you control. Agent-friendly: clear output, bundled skills.
+- **Skills** · [github](https://github.com/roxblnfk/skills)  
+  Composer plugin that finds AI agent skills bundled in your dependencies and installs them into your project.
+- **Rapira** · [github](https://github.com/rapira-rs) · [docs](https://rapira.rs/) · [blog](https://rapira.rs/blog/)  
+  The fastest PHP application server, from the RoadRunner maintainers. Three run modes — fits both legacy and new projects.
+- **RoadRunner PHP** · [github](https://github.com/roadrunner-php) · [docs](https://docs.roadrunner.dev/)  
+  PHP side of RoadRunner: workers, SDKs for Jobs, KV, gRPC, Metrics, Locks and more.
+- **Cycle ORM** · [github](https://github.com/cycle/orm) · [docs](https://cycle-orm.dev/docs)  
+  DataMapper ORM. Author of Cycle ORM v2 — summary: [`Ru`](https://gist.github.com/roxblnfk/e86fa6c591921b19dd8b9afaa1afd7cf) · [`En`](https://gist.github.com/roxblnfk/c6dbd42ac2a45d60eca43a2e13388ffa).  
+  Prefer ActiveRecord? Try [cycle/active-record](https://github.com/cycle/active-record).
+- **Spiral** · [github](https://github.com/spiral) · [docs](https://spiral.dev/docs) · [blog](https://spiral.dev/blog)  
+  PHP framework for distributed, long-running apps: IoC scopes, interceptors, telemetry, gRPC and native
+  [RoadRunner](https://github.com/roadrunner-server/roadrunner) integration.
+- **Buggregator Trap** · [github](https://github.com/buggregator/trap) · [docs](https://github.com/buggregator/trap/tree/master/docs)  
+  Free, lightweight debug client and server: dumps, logs, traces, telemetry and profilers in one place. Console and web UI, zero setup. Ships with AI agent skills.
+- **dload** · [github](https://github.com/php-internal/dload)  
+  Downloads binaries and artifacts (RoadRunner, Temporal, etc.) for your PHP project in one command.
+- **Yii 3** · [github](https://github.com/yiisoft)  
+  Core contributor. My packages: [injector](https://github.com/yiisoft/injector), [Cycle ORM integration](https://github.com/yiisoft/yii-cycle), [Rapira runner](https://github.com/yiisoft/yii-runner-rapira).
 
-### Previously maintained · now on passive support
+### In the past
 
-- **[Wippy](https://github.com/wippyai)**  
-  An AI System That Builds Itself and Your Product
-- **[dload](https://github.com/php-internal/dload)**  
-  Download artifacts easily.
-- **[Buggregator Trap](https://github.com/buggregator/trap)**  
-  Very cool **free** debug tool. X10 better than Spatie Ray and etc. Debug helpers, CLI-server with console and web UI.
-- **[Temporal PHP SDK](https://github.com/temporalio/sdk-php)**  
-  Scalable and reliable runtime for durable function executions (Workflows). [PHP Samples](https://github.com/temporalio/samples-php).
-- **[Yii 3](https://github.com/yiisoft) Framework**  
- ✔️ Made the [Injector](https://github.com/yiisoft/injector) — an independent package from Yii Software. Try it!  
- ✔️ [Cycle ORM integration](https://github.com/yiisoft/yii-cycle).
-
- ✔️ If you need to generate a complex structure office document 📄 using templates try my
-[TinyButStrong fork](https://github.com/roxblnfk/tinybutstrong) with the
-[Opentbs plugin](https://github.com/Skrol29/opentbs).
+- **Wippy** · [github](https://github.com/wippyai)  
+  An AI system that builds itself and your product.
+- **Temporal PHP SDK** · [github](https://github.com/temporalio/sdk-php) · [docs](https://docs.temporal.io/develop/php) · [samples](https://github.com/temporalio/samples-php)  
+  Durable execution runtime for PHP workflows.
+- **TinyButStrong fork** · [github](https://github.com/roxblnfk/tinybutstrong)  
+  Template engine for complex office documents 📄, works with the [OpenTBS plugin](https://github.com/Skrol29/opentbs).
 
 ### Follow me
 
